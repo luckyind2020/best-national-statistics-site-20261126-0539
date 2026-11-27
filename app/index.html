@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Portal Statistik Indonesia</title>
+<meta name="description" content="Portal statistik Indonesia: penduduk, ekonomi, harga, tenaga kerja, dan sosial — angka resmi BPS dan Bank Indonesia, 2019–2024.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e8a33d'/%3E%3Ctext x='16' y='23' font-size='19' font-weight='800' text-anchor='middle' font-family='sans-serif' fill='%230a2e2d'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span class="brand-name">NusaStat</span>
+      <span class="brand-sub">Portal Statistik Indonesia</span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="home">Beranda</a>
+      <a href="#/penduduk" data-nav="penduduk">Penduduk</a>
+      <a href="#/ekonomi" data-nav="ekonomi">Ekonomi</a>
+      <a href="#/harga-kerja" data-nav="harga-kerja">Harga &amp; Kerja</a>
+      <a href="#/sosial" data-nav="sosial">Sosial</a>
+      <a href="#/data" data-nav="data">Tabel Data</a>
+      <a href="#/tentang" data-nav="tentang">Tentang</a>
+    </nav>
+    <label class="yearpick">Tahun
+      <select id="yearSelect" aria-label="Pilih tahun data">
+        <option value="2024" selected>2024</option>
+        <option value="2023">2023</option>
+        <option value="2022">2022</option>
+        <option value="2021">2021</option>
+        <option value="2020">2020</option>
+        <option value="2019">2019</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<main id="app" class="wrap" aria-live="polite"></main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>NusaStat</strong> — portal statistik Indonesia yang independen dan terbuka.
+    Angka di situs ini dikutip dari publikasi resmi
+    <a href="#/tentang">Badan Pusat Statistik (BPS)</a> dan Bank Indonesia, tahun 2019–2024.
+    NusaStat bukan situs pemerintah dan tidak berafiliasi dengan BPS.</p>
+    <p class="fine">Dibangun sebagai situs statis tanpa pelacak dan tanpa permintaan jaringan.
+    Semua grafik digambar dari data yang tersimpan di situs ini.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
